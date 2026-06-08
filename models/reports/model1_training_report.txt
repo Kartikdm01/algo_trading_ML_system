@@ -1,0 +1,40 @@
+MODEL 1: XGBoost Opportunity Filter
+
+Scale Pos Weight: 7.96271186440678
+Min Trades For Model 2: 100
+Max Trades For Model 2: 300
+
+Threshold Testing:
+Threshold: 0.3 | Precision: 0.0985 | Recall: 0.6667 | F1: 0.1717 | Predicted Trades: 406 | Trade Score: 0.7389 | Custom Score: 0.3476
+Threshold: 0.4 | Precision: 0.0882 | Recall: 0.3500 | F1: 0.1409 | Predicted Trades: 238 | Trade Score: 1.0000 | Custom Score: 0.2685
+Threshold: 0.5 | Precision: 0.0948 | Recall: 0.1833 | F1: 0.1250 | Predicted Trades: 116 | Trade Score: 1.0000 | Custom Score: 0.2179
+Threshold: 0.6 | Precision: 0.1154 | Recall: 0.1000 | F1: 0.1071 | Predicted Trades: 52 | Trade Score: 0.5200 | Custom Score: 0.1496
+Threshold: 0.7 | Precision: 0.1176 | Recall: 0.0333 | F1: 0.0519 | Predicted Trades: 17 | Trade Score: 0.1700 | Custom Score: 0.0844
+
+Best Threshold:
+0.3
+
+Best Custom Score:
+0.3476352565593353
+
+Final Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.92      0.39      0.55       602
+           1       0.10      0.67      0.17        60
+
+    accuracy                           0.42       662
+   macro avg       0.51      0.53      0.36       662
+weighted avg       0.85      0.42      0.52       662
+
+
+Feature Columns:
+- return_1
+- return_3
+- return_5
+- ema_gap
+- rsi
+- atr_pct
+- range_pct
+- volume_ratio
+- adx
